@@ -8,54 +8,54 @@ class VideoPage extends StatelessWidget {
   final List<Map<String, String>> videos = const [
     {
       'judul': 'Lando Norris pool Laps Mexican GP 2025',
-      'url': 'https://youtu.be/1ML-7FvHcYk?si=ki2UfSYzW6EToSEe',
-      'thumbnail': 'https://img.youtube.com/vi/1ML-7FvHcYk/0.jpg',
+      'url': 'https://youtu.be/-0hB5Y_kje8?si=-drf9xUjX7bdI22P',
+      'thumbnail': 'https://img.youtube.com/vi/-0hB5Y_kje8/0.jpg',
     },
     {
-      'judul': 'Max Verstappens Pole Lap 2025 United States Grand Prix',
-      'url': 'https://youtu.be/lqDFtwA7EKQ?si=28qqvoQnabvy3z80',
-      'thumbnail': 'https://img.youtube.com/vi/lqDFtwA7EKQ/0.jpg',
+      'judul': 'pov : jam pelajaran sekolah meme kucing',
+      'url': 'https://youtu.be/zSoBzlXagrk?si=9dy3fj5x1NgbHgpJ',
+      'thumbnail': 'https://img.youtube.com/vi/zSoBzlXagrk/0.jpg',
     },
     {
       'judul': 'George Russells Pole Lap 2025 Singapore Grand Prix',
-      'url': 'https://youtu.be/UsYE6ctkLEg?si=fgFxK2eVJAA_aJMp',
-      'thumbnail': 'https://img.youtube.com/vi/UsYE6ctkLEg/0.jpg',
+      'url': 'https://youtu.be/L5rRNzhknWM?si=x3QB3G3CojT1KQKr',
+      'thumbnail': 'https://img.youtube.com/vi/L5rRNzhknWM/0.jpg',
     },
     {
       'judul': 'Max Verstappens Pole Lap 2025 Azerbaijan Grand Prix',
-      'url': 'https://youtu.be/eRWzYPUJsvc?si=HqGzETdcy544p1dw',
-      'thumbnail': 'https://img.youtube.com/vi/eRWzYPUJsvc/0.jpg',
+      'url': 'https://youtu.be/g3kN_YL7bRk?si=2-BH7YUQKKbltkpq',
+      'thumbnail': 'https://img.youtube.com/vi/g3kN_YL7bRk/0.jpg',
     },
     {
       'judul': 'Max Verstappens Pole Lap 2025 Italian GP',
-      'url': 'https://youtu.be/wgZdpFRpZCs?si=t7Anz8N8wJqvUGx7',
-      'thumbnail': 'https://img.youtube.com/vi/wgZdpFRpZCs/0.jpg',
+      'url': 'https://youtu.be/YzWfXKHNXD8?si=2k5TTw-lBVXUImQV',
+      'thumbnail': 'https://img.youtube.com/vi/YzWfXKHNXD8/0.jpg',
     },
     {
       'judul':
           'Oscar Piastri Sets Track Record With Pole Lap 2025 Dutch Grand Prix',
-      'url': 'https://youtu.be/QGIEhlHEUKI?si=BUZQ4ys3-4Jfpm9M',
-      'thumbnail': 'https://img.youtube.com/vi/QGIEhlHEUKI/0.jpg',
+      'url': 'https://youtu.be/qn2FWZj6FIo?si=IGjRVsHdnxK1NNV6',
+      'thumbnail': 'https://img.youtube.com/vi/qn2FWZj6FIo/0.jpg',
     },
     {
       'judul': 'Charles Leclercs Pole Lap 2025 Hungarian Grand Prix',
-      'url': 'https://youtu.be/t0STbmZj1pM?si=OBOv5hdQ-P2kjhqo',
-      'thumbnail': 'https://img.youtube.com/vi/t0STbmZj1pM/0.jpg',
+      'url': 'https://youtu.be/B8FvUrfSrBA?si=u7kxyhkFcUXsNKh7',
+      'thumbnail': 'https://img.youtube.com/vi/B8FvUrfSrBA/0.jpg',
     },
     {
       'judul': 'Lando Norris Pole Lap 2025 Belgian Grand Prix',
-      'url': 'https://youtu.be/dO7UdNWjtsw?si=nltxVlJMfDT2SJYc',
-      'thumbnail': 'https://img.youtube.com/vi/dO7UdNWjtsw/0.jpg',
+      'url': 'https://youtu.be/R8v0umjH4f0?si=Kh9SiaAR11lJcHjN',
+      'thumbnail': 'https://img.youtube.com/vi/R8v0umjH4f0/0.jpg',
     },
     {
       'judul': 'Max Verstappens Pole Lap 2025 British Grand Prix',
-      'url': 'https://youtu.be/ooeujTa2-k8?si=i6MAKd_7P1uvEa4h',
-      'thumbnail': 'https://img.youtube.com/vi/ooeujTa2-k8/0.jpg',
+      'url': 'https://youtu.be/MXuGxUNoOwQ?si=HRGa5S4NJjbMdH6z',
+      'thumbnail': 'https://img.youtube.com/vi/MXuGxUNoOwQ/0.jpg',
     },
     {
       'judul': 'Lando Norris Pole Lap 2025 Austrian Grand Prix',
-      'url': 'https://youtu.be/nEWdQ4QeF5w?si=mipQLzKQn0dj93Vp',
-      'thumbnail': 'https://img.youtube.com/vi/nEWdQ4QeF5w/0.jpg',
+      'url': 'https://youtu.be/6jPxjV8vHPs?si=ca6MGz2PKhv_QaKD',
+      'thumbnail': 'https://img.youtube.com/vi/6jPxjV8vHPs/0.jpg',
     },
   ];
 
@@ -78,7 +78,7 @@ class VideoPage extends StatelessWidget {
         backgroundColor: Colors.transparent,
         elevation: 0,
         title: Text(
-          'Video seputar Formula 1',
+          'Video',
           style: GoogleFonts.poppins(
             fontSize: 24,
             fontWeight: FontWeight.bold,

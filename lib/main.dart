@@ -55,7 +55,7 @@ class _HomePageState extends State<HomePage> with TickerProviderStateMixin {
         Container(
           decoration: const BoxDecoration(
             gradient: LinearGradient(
-              colors: [Color(0xFF0F2027), Color(0xFF203A43), Color(0xFF2C5364)],
+              colors: [Color(0xFFF5DDD3), Color(0xFFE8C4B3), Color(0xFFD4896C)],
               begin: Alignment.topCenter,
               end: Alignment.bottomCenter,
             ),
@@ -65,14 +65,14 @@ class _HomePageState extends State<HomePage> with TickerProviderStateMixin {
         Scaffold(
           backgroundColor: Colors.transparent,
           appBar: AppBar(
-            backgroundColor: Colors.black.withOpacity(0.3),
+            backgroundColor: const Color(0xFFD4896C).withOpacity(0.3),
             elevation: 0,
             centerTitle: true,
             flexibleSpace: ClipRect(
               child: BackdropFilter(
                 filter: ImageFilter.blur(sigmaX: 10, sigmaY: 10),
                 child: Container(
-                  color: const Color.fromARGB(255, 0, 0, 0).withOpacity(0.2),
+                  color: const Color(0xFFD4896C).withOpacity(0.2),
                 ),
               ),
             ),
@@ -81,7 +81,7 @@ class _HomePageState extends State<HomePage> with TickerProviderStateMixin {
               style: TextStyle(
                 fontWeight: FontWeight.bold,
                 fontSize: 22,
-                color: Colors.white,
+                color: Color(0xFF5C3A2A),
                 letterSpacing: 1.2,
               ),
             ),
@@ -115,14 +115,9 @@ class _HomePageState extends State<HomePage> with TickerProviderStateMixin {
               filter: ImageFilter.blur(sigmaX: 8, sigmaY: 8),
               child: NavigationBar(
                 animationDuration: const Duration(milliseconds: 400),
-                backgroundColor: const Color.fromARGB(
-                  255,
-                  3,
-                  2,
-                  0,
-                ).withOpacity(0.3),
+                backgroundColor: const Color(0xFFD4896C).withOpacity(0.3),
                 height: 70,
-                indicatorColor: Colors.blueAccent.withOpacity(0.4),
+                indicatorColor: const Color(0xFFD4896C).withOpacity(0.4),
                 labelBehavior:
                     NavigationDestinationLabelBehavior.onlyShowSelected,
                 selectedIndex: _selectedIndex,
